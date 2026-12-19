@@ -1,0 +1,4 @@
+interface:
+  display_name: "Matchcut Vlog Edit"
+  short_description: "Shape everyday and travel footage into a story or revise a cut"
+  default_prompt: "Use $vlog-edit to shape my footage into a character-led vlog, preserving the moments I marked."

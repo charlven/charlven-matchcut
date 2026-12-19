@@ -1,0 +1,4 @@
+interface:
+  display_name: "Matchcut Vlog Opening"
+  short_description: "Design a vlog cold open, pre-title montage or title treatment"
+  default_prompt: "Use $vlog-opening to build a short opening from my footage and preserve the main edit."

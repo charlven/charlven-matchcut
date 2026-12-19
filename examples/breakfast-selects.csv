@@ -1,0 +1,4 @@
+shot_id,source,in_seconds,out_seconds
+quiet,kitchen.mov,5,7
+grinder,counter.mov,2.4,3.4
+reply,table.mov,8.1,10.6

@@ -1,0 +1,6 @@
+{"fps":"30","shots":[
+  {"id":"quiet","source":"kitchen.mov","start":0,"frames":60,"in_seconds":5},
+  {"id":"grinder","source":"counter.mov","start":60,"frames":30,"in_seconds":"2.4"},
+  {"id":"reply","source":"table.mov","start":90,"frames":75,"in_seconds":"8.1"},
+  {"id":"cups","source":"cups.jpg","start":165,"frames":60,"kind":"still","in_seconds":0}
+]}
